@@ -1,2 +1,5 @@
-out/
+makefun-keypair.json
 .tmp/
+out/
+transcripts.tar.gz
+muse-usage.jsonl
